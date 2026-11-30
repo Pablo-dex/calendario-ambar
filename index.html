@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuestro Calendario de Adviento ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+  <div class="snow-bg" aria-hidden="true"></div>
+
+  <!-- Pantalla de Contraseña (Opcional - se activa en data.js) -->
+  <div id="lockScreen" class="lock-screen hidden">
+    <div class="lock-card">
+      <div class="lock-icon">🎄</div>
+      <h2 class="serif">Solo para ti</h2>
+      <p>Ingresa nuestra fecha especial para abrir tu calendario de diciembre.</p>
+      <input type="password" id="passInput" placeholder="••••" maxlength="10" />
+      <button class="btn-primary" onclick="checkPassword()">Entrar ✨</button>
+      <p id="passError" class="error-msg hidden">Esa no es, intenta de nuevo ❤️</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <header>
+      <div class="christmas-kicker">Nuestro calendario de adviento</div>
+      <p class="subtitle">Amour, quiero decirte que aunque estemos lejos, cada día de este mes guarda un pedacito de nosotros: una foto, una nota o una sorpresa especial para ti. Tomaré cada uno de los 31 de este mes para que recuerdes cuánto te amo y lo valiosa que eres (abre una casilla cada dia). 🎁
+      </p>
+
+      <div class="stats-panel">
+        <div class="stat-pill">
+          <span class="stat-label">Para Navidad</span>
+          <span id="daysTo24" class="stat-value">24 días</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-pill">
+          <span class="stat-label">Para Año Nuevo</span>
+          <span id="daysTo31" class="stat-value">31 días</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-pill">
+          <span class="stat-label">Descubiertos</span>
+          <span id="openedCount" class="stat-value">0 / 31</span>
+        </div>
+      </div>
+
+      <div class="progress-track">
+        <div id="progressFill" class="progress-fill"></div>
+      </div>
+    </header>
+
+    <main id="calendarGrid" class="grid"></main>
+
+    <footer>
+      <p class="footer-note">Hecho con todo mi amor exclusivamente para mi razón de vivir: Mi Ambar ❤️</p>
+    </footer>
+  </div>
+
+  <!-- Modal de contenido diario -->
+  <div id="modalOverlay" class="modal-overlay" onclick="closeModal()">
+    <div class="modal-card" onclick="event.stopPropagation()">
+      <button class="close-btn" onclick="closeModal()" aria-label="Cerrar">✕</button>
+      <div id="modalBadge" class="modal-badge">Día 1</div>
+      <h2 id="modalTitle" class="serif modal-title">Título</h2>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Notificación -->
+  <div id="toast" class="toast"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
