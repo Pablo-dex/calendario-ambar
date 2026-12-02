@@ -44,7 +44,7 @@ const CALENDARIO_DATA = [
     dia: 6,
     tipo: "foto",
     titulo: "La canción que me transporta a ti 🎶",
-    imagen: "assets/fotos/pov2.jpeg",
+    imagen: "assets/fotos/pov2.JPEG",
     pieFoto: "Amo mirarte",
     texto: "Amo esa cancion, porque asi suenan tus besos y hermosa cara.",
     spotifyEmbed: "https://open.spotify.com/embed/track/1F2JdXzAJRfCYNhIelTuVU?utm_source=generator&si=e23f6ca85dbe4e32"
@@ -152,7 +152,7 @@ const CALENDARIO_DATA = [
       {
         nombre: "Sierra Gorda",
         fecha: "Noviembre 2025",
-        imagen : "assets/fotos/sierra.jpg",
+        imagen : "assets/fotos/sierra.JPG",
         recuerdo: "El frío de la montaña, los paisajes verdes y estar abrazados en medio de la nada.",
         mapsUrl: "https://maps.google.com/?q=Sierra+Gorda+Queretaro"
       },
@@ -253,7 +253,7 @@ const CALENDARIO_DATA = [
     dia: 22,
     tipo: "foto",
     titulo: "Mandarinita❤️",
-    imagen: "assets/fotos/nalgui.jpg",
+    imagen: "assets/fotos/nalgui.JPG",
     posicion: "center 80%",
     pieFoto: "profundamente enamorado de ti",
     texto: "Me sigue dando la misma emoción verte hoy que la primera vez que me gustaste; no me canso nunca de ti.",
@@ -354,7 +354,7 @@ const CALENDARIO_DATA = [
     texto: "Pasa tu dedo sobre el cuadro dorado para descubrir lo que te ganaste hoy:",
     premioTitulo: "🎟️ GANASTE !!",
     premioTexto: "🚨 ¡Pase para cita de arte y bebiditat en lugar lindo (1 uso) .",
-    premioImagen: "assets/fotos/puerto.jpg"
+    premioImagen: "assets/fotos/puerto.JPG"
   },
 
     {
